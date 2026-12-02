@@ -1,0 +1,21 @@
+{
+  "name": "Hamburguesería Black and White",
+  "short_name": "Black and White",
+  "lang": "es",
+  "start_url": "/blackandwhite-web/",
+  "display": "standalone",
+  "background_color": "#0b0a09",
+  "theme_color": "#0b0a09",
+  "icons": [
+    {
+      "src": "/blackandwhite-web/icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/blackandwhite-web/icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://almaiberica.github.io/blackandwhite-web/sitemap.xml
